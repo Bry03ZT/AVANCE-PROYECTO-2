@@ -228,14 +228,51 @@ Se diseñan pruebas donde el moderador observa al usuario interactuar con el pro
 
 **Perfil de participantes:** 3 usuarios simulados externos al equipo, representando los roles de Vendedor, Encargado de Almacén y Repartidor.
 
-**Métricas aplicadas:**
-- **Completación sin ayuda:** El usuario llega al fin de la tarea sin preguntar.
-- **Tiempo de tarea:** Segundos/Minutos invertidos.
-- **Satisfacción:** Escala de 1 a 5 (Post-tarea).
+**Responsables de la sesión:** Sofía Rojas (moderadora) y Carlos Ruiz (registro de métricas).
 
-**Responsable de la sesión:** Sofía Rojas (moderadora) y Carlos Ruiz (registro de métricas).
+**Métricas fijas aplicadas en cada tarea:**
 
-**Tareas a evaluar:**
-1. **Vendedor:** Registrar un pedido de "Sala Moderna" para un cliente nuevo.
-2. **Almacén:** Identificar qué productos tienen stock crítico y actualizar la cantidad de un producto.
-3. **Repartidor:** Localizar la dirección de la primera entrega del día y marcarla como entregada.
+| Métrica | Descripción | Instrumento |
+| :--- | :--- | :--- |
+| **Completación sin ayuda** | El usuario llega al fin de la tarea sin preguntar ni solicitar ayuda al moderador. | Observación directa |
+| **Tiempo de tarea** | Tiempo invertido desde el inicio hasta la completación de la tarea (Segundos/Minutos). | Cronómetro |
+| **Satisfacción** | Pregunta post-tarea sobre facilidad de uso (escala de 1 a 5). | Encuesta post-tarea |
+
+---
+
+**Tarea 1: Vendedor - Registro de nuevo pedido**
+Participante: Representante del rol de Vendedor
+
+> _"Registra un pedido del producto 'Sala Moderna' para un cliente nuevo en el sistema."_
+
+| Métrica | Criterio de éxito |
+| :--- | :--- |
+| Completación sin ayuda | Completa la tarea de principio a fin sin solicitar ayuda. |
+| Tiempo de tarea | ≤ 3 minutos. |
+| Satisfacción | Puntaje ≥ 4 / 5. |
+
+---
+
+**Tarea 2: Almacén - Gestión de inventario crítico**
+Participante: Representante del rol de Encargado de Almacén
+
+> _"Identifica qué productos tienen stock crítico en el sistema y actualiza la cantidad de un producto específico."_
+
+| Métrica | Criterio de éxito |
+| :--- | :--- |
+| Completación sin ayuda | Completa la tarea de principio a fin sin solicitar ayuda. |
+| Tiempo de tarea | ≤ 3 minutos. |
+| Satisfacción | Puntaje ≥ 4 / 5. |
+
+---
+
+**Tarea 3: Repartidor - Gestión de entregas**
+Participante: Representante del rol de Repartidor
+
+> _"Localiza la dirección de la primera entrega del día en tu panel y marca el pedido como entregado."_
+
+| Métrica | Criterio de éxito |
+| :--- | :--- |
+| Completación sin ayuda | Completa la tarea de principio a fin sin solicitar ayuda. |
+| Tiempo de tarea | ≤ 3 minutos. |
+| Satisfacción | Puntaje ≥ 4 / 5. |

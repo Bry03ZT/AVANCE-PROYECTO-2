@@ -177,6 +177,18 @@ _En esta fase se ejecutan las pruebas sobre el prototipo construido._
 
 ## **3.6. Planificación de ciclos BML**
 
+Cada ciclo del proceso Construir - Medir - Aprender emplea un artefacto mínimo de validación distinto, elegido según la pregunta que se busca responder en ese momento del proyecto.
+
+### **3.6.1. Descripción de MVPs por ciclo**
+
+Los MVPs son las versiones desarrolladas del sistema. El MVP v1.0 se despliega en un entorno de prueba controlado; el MVP v2.0 avanza hacia un entorno con mayor alcance según los aprendizajes del ciclo anterior. Los demás ciclos (Ciclos 1, 2 y 5) emplean artefactos mínimos de validación más ligeros que no constituyen un MVP.
+
+**MVP v1.0 (Ciclo 3):** Primera versión del sistema desplegada en un entorno de prueba controlado. Se construye en uno o más Sprints e incorpora los ajustes de UX validados en el Ciclo 2. Permite medir el impacto real con un grupo pequeño de usuarios en entorno de prueba.
+
+**MVP v2.0 (Ciclo 4):** Segunda versión del sistema, construida en Sprints adicionales, con mejoras derivadas del Ciclo 3: validación de mejoras en la gestión de stock crítico y optimización de rutas.
+
+### **3.6.2. Tabla de ciclos BML**
+
 | Ciclo | Artefacto mínimo de validación | Objetivo de validación | Requiere Sprint | Estado |
 | :--- | :--- | :--- | :--- | :--- |
 | **Ciclo 1** | Prototipo navegable | Validar flujos básicos y usabilidad inicial. | No | ✅ Completado |
